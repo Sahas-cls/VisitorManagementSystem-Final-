@@ -19,7 +19,7 @@ const allowedOrigins = [
   "https://visitor-management.online",
   "https://www.visitor-management.online",
   "http://localhost:5173",
-  "https://vms.concordit.net/",
+  "https://vms.concordit.net",
 ];
 
 server.use(
